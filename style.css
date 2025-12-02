@@ -1,0 +1,12 @@
+p{
+    color:red;
+    font-size: large;
+font-family: 'Courier New', Courier, monospace;
+}
+body{
+background-color: aqua;
+background-image: -moz-element();
+max-width: 800px;
+margin: auto;
+
+}
